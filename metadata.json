@@ -1,0 +1,8 @@
+{
+  "name": "GROW DONS SERVICES",
+  "description": "Professional website for GROW DONS SERVICES, a leading indigenous chemical products and services provider for the oil, gas, and mining sectors in Nigeria.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
