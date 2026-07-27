@@ -3,7 +3,7 @@ import { Users, GraduationCap, Award, Linkedin, Mail } from "lucide-react";
 
 const TEAM_MEMBERS = [
   {
-    name: "Dr. Kola Panukuchikaobi",
+    name: "Donatus Ezioku Ukachi",
     role: "Chief Executive Officer / MD",
     qualification: "Ph.D. Chemical Engineering",
     image: "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&q=80&w=400",
